@@ -28,3 +28,5 @@ Reference credits: **David Murray's ROMTERM** and **TexElec's**
 The original ROMTERM program remains available from that page. These independent
 example sources may be reused under the fork's
 [BSD 2-Clause license](https://github.com/oodler577/x16-emulator/blob/serial-network/LICENSE).
+
+Try the [X16 PING / Python PONG demo](Ping-Pong-Demo) for ten numbered request/reply exchanges using pure x16net bindings.
