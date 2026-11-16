@@ -10,3 +10,6 @@
 * [Troubleshooting](Networking-Troubleshooting)
 
 * [PING/PONG demo](Ping-Pong-Demo)
+
+* [Gopher browser demo](Gopher-Demo)
+* [Extended networking commands](Extended-Networking)

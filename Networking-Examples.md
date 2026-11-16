@@ -30,3 +30,9 @@ example sources may be reused under the fork's
 [BSD 2-Clause license](https://github.com/oodler577/x16-emulator/blob/serial-network/LICENSE).
 
 Try the [X16 PING / Python PONG demo](Ping-Pong-Demo) for ten numbered request/reply exchanges using pure x16net bindings.
+
+## Gopher browser
+
+The [bundled Gopher demo](Gopher-Demo) uses the pure x16net Prog8 bindings for
+menus, text, search and binary downloads. No separate Python server is needed
+when browsing a reachable public Gopher service.

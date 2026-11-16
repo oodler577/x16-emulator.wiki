@@ -44,7 +44,8 @@ ATI
 Expected identification:
 
 ```text
-X16 host TCP modem (Zimodem-compatible subset)
+X16 host TCP modem - Zimodem command bridge 0.2
+MOCK Wi-Fi; networking uses the host connection
 OK
 ```
 
@@ -99,15 +100,17 @@ you see is the server's reply.
 To finish this manual session, close the emulator and stop the server with
 Ctrl-C. Restart the emulator before trying another example.
 
-## Supported-command differences that matter here
+## Additional commands in preview 0.2.0
 
-* Use **ATD"host:port"** for raw TCP. **ATDT**/Telnet negotiation is not implemented.
-* **AT+CONFIG** is not needed and is unsupported: the host already has networking.
-* **+++ is ordinary stream data**, not an escape back to command mode.
-* Programs can disconnect by dropping DTR; the sample TCP clients do this.
-* **AT&G**, TLS/HTTPS, SSH, UDP, incoming listeners and firmware updates are not
-  implemented.
+* Use `ATD"host:port"` for raw TCP and `ATDT"host:port"` for Telnet negotiation.
+* `AT+CONFIG` identifies its Wi-Fi setup as a **MOCK** using the host bridge.
+* Pause one second, send `+++`, then pause one second to return to command mode.
+  `ATC` shows connection information, `ATH` disconnects, and `ATO` resumes.
+* Programs can still disconnect by dropping DTR.
+* TLS, SSH, AT&G downloads, incoming calls and second-UART attachments are
+  described in [Extended networking](Extended-Networking). UDP is a separately
+  documented emulator extension. Firmware updates are not emulated.
 
-The manual steps follow ROMTERM's published configuration guidance. The wiki's
-small programs and host TCP path were exercised on the Linux VM; the ROMTERM UI
-steps are provided for you to check interactively.
+The prior preview's ROMTERM path was manually exercised on Windows with a local
+TCP echo server. New protocol behavior is tested with local native fixtures on
+Linux and Windows; physical-card validation remains separate.

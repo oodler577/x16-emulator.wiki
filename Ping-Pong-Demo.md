@@ -9,7 +9,7 @@ Download into your emulator folder:
 
 * [x16net-ping.prg](https://raw.githubusercontent.com/wiki/oodler577/x16-emulator/x16net-ping.prg)
 * [pong-server.py](https://raw.githubusercontent.com/wiki/oodler577/x16-emulator/pong-server.py)
-* [x16net.bin](https://github.com/retrodores/x16net/releases/download/v0.1.1/x16net.bin)
+* [x16net.bin](https://github.com/retrodores/x16net/releases/download/v0.1.3/x16net.bin)
 
 Stop the earlier echo server first: this server also uses 127.0.0.1:2323.
 Run Python on the same Windows PC as the emulator:
