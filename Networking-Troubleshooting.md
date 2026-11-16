@@ -8,8 +8,11 @@ that executable. Check the full path if another x16emu is on your PATH.
 
 ## Windows says a DLL is missing
 
-Extract the complete Windows ZIP and keep the supplied DLLs beside x16emu.exe.
-Do not copy only the EXE into an unrelated emulator installation.
+Preview 0.1.0 omitted `libz-1.dll`; a message naming that file is a packaging
+bug. Download **serial-network-v0.1.1 or later** and extract the complete Windows
+ZIP into a fresh folder. Add your compatible `rom.bin` and ROMTERM.PRG.
+Keep all supplied DLLs beside x16emu.exe. Installing MSYS2 is not required.
+Do not rename zlib1.dll to libz-1.dll; use the correctly bundled runtime.
 
 ## ROMTERM finds no card, or ATI gives no response
 

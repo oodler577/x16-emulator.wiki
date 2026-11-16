@@ -8,7 +8,7 @@ subset; it does not execute ESP32 firmware.
 
 ## Windows x86-64
 
-1. Download **x16emu-serial-network-windows-x86_64.zip**.
+1. Download **x16emu-serial-network-windows-x86_64.zip** from preview **0.1.1 or later** (0.1.0 omitted a required runtime DLL).
 2. Extract the complete ZIP into a new folder. Keep its runtime DLLs beside
    x16emu.exe.
 3. Copy your compatible **rom.bin** into that folder. The archive does not
