@@ -3,16 +3,23 @@
 ## The emulator rejects -serialcard
 
 You are probably running the normal upstream executable or an older build.
-Download the **serial-network** preview from this fork's Releases page and run
+Download the **serial-network** overlay from this fork's Releases page and run
 that executable. Check the full path if another x16emu is on your PATH.
 
 ## Windows says a DLL is missing
 
-Preview 0.1.0 omitted `libz-1.dll`; a message naming that file is a packaging
-bug. Download **serial-network-v0.2.0 or later** and extract the complete Windows
-ZIP into a fresh folder. Add your compatible `rom.bin` and ROMTERM.PRG.
-Keep all supplied DLLs beside x16emu.exe. Installing MSYS2 is not required.
-Do not rename zlib1.dll to libz-1.dll; use the correctly bundled runtime.
+Download the [0.2.1 Windows overlay](https://github.com/oodler577/x16-emulator/releases/tag/serial-network-v0.2.1) and
+extract the complete ZIP. Keep the supplied DLLs and CA bundle beside
+`x16emu.exe` and keep your R49 `rom.bin` there. The current ZIP includes the
+SDL runtime required by the executable. Installing MSYS2 is unnecessary.
+
+## Gameplay slows down with the overlay
+
+Update older previews to 0.2.1. Check the full executable path to make sure
+you started the updated build. For games that do not need networking, omit
+`-serialcard` or uncheck **Serial Card** in X16 For All Time. If slowness
+persists, note the emulator version, game, CPU speed, host OS, and whether the
+flag was passed.
 
 ## ROMTERM finds no card, or ATI gives no response
 
@@ -54,7 +61,7 @@ separate from ROMTERM's local echo.
 
 ## The connection works, but +++ or ATH does not disconnect
 
-In preview 0.2.0, pause one second before and after `+++`. Then issue `ATH`,
+On 0.2.0 or later, pause one second before and after `+++`. Then issue `ATH`,
 or `ATC` for connection information. Unguarded plus signs remain stream data.
 Older previews do not recognize the escape sequence. Programs may still use
 DTR deassertion; the BASIC and Prog8 TCP examples show that path.

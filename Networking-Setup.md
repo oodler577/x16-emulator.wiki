@@ -1,18 +1,15 @@
 # Set up emulator networking
 
-Use a **serial-network preview release** from
-[oodler577/x16-emulator](https://github.com/oodler577/x16-emulator/releases).
-The ordinary upstream emulator and this fork's unchanged master branch do not
-include this feature. Preview 0.2.0 adds Telnet, TLS, SSH, downloads, incoming calls and serial
-attachments. It does not execute ESP32 firmware.
+Use [serial/network overlay 0.2.1](https://github.com/oodler577/x16-emulator/releases/tag/serial-network-v0.2.1) with
+the Commander X16 R49 ROM. The overlay replaces the emulator executable and
+adds a host network bridge for the emulated serial card.
 
 ## Windows x86-64
 
-1. Download **x16emu-serial-network-windows-x86_64.zip** from preview **0.2.0 or later** (0.1.0 omitted a required runtime DLL).
-2. Extract the complete ZIP into a new folder. Keep its runtime DLLs beside
-   x16emu.exe. Keep `curl-ca-bundle.crt` too.
-3. Copy your compatible **rom.bin** into that folder. The archive does not
-   include an X16 ROM; the examples here were checked with R49.
+1. Download **x16emu-serial-network-windows-x86_64.zip** from the 0.2.1 release.
+2. Extract the complete ZIP over a copy of a clean R49 installation. Keep
+   all supplied DLLs and `curl-ca-bundle.crt` beside `x16emu.exe`.
+3. Keep the R49 **rom.bin** in that folder. The archive does not include an X16 ROM.
 4. Double-click **start-serial-network.bat**.
 
 From PowerShell in that folder, the equivalent command is:
@@ -48,6 +45,16 @@ If an extraction tool discarded executable permissions:
 ```sh
 chmod +x x16emu start-serial-network.sh
 ```
+
+## Gameplay and networking
+
+For ordinary gameplay, launch the overlay executable without `-serialcard`.
+In X16 For All Time, explicitly uncheck **Serial Card** for that launch. The
+emulator skips serial update, interrupt, and I/O calls when the card is off.
+The supplied networking and Gopher launch scripts enable the card.
+
+The second UART options `-serial2` and `-serial2-device` require
+`-serialcard`. They can appear before or after it.
 
 ## Settings for the first test
 

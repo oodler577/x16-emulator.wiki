@@ -12,7 +12,7 @@ and try small **Prog8, BASIC, and assembly** programs.
 
 Downloads:
 
-* [Emulator preview releases: Windows and Linux](https://github.com/oodler577/x16-emulator/releases)
+* [Serial/network overlay 0.2.1 for Windows and Linux](https://github.com/oodler577/x16-emulator/releases/tag/serial-network-v0.2.1)
 * [x16net library releases](https://github.com/retrodores/x16net/releases)
 * [TexElec card page and ROMTERM download](https://texelec.com/product/commander-x16-serial-network-card/)
 
@@ -22,5 +22,6 @@ VirtualBox adapter, or separate networking service to use it.
 
 This wiki is limited to setting up and exercising emulator networking.
 
-Preview **0.2.0** bundles `x16net-gopher.prg` and the matching `x16net.bin`.
+Overlay **0.2.1** fixes the gameplay slowdown from idle serial emulation and restores optimized builds.
+It bundles `x16net-gopher.prg` and the matching `x16net.bin`.
 Wi-Fi configuration is clearly labeled **MOCK**; all networking uses the host.
